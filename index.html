@@ -8,27 +8,31 @@
 </head>
 <body>
   <div id="calDiv">
-    <div id="display"> display </div>
+    <div id="display">0</div>
     <div id="btnDiv">
-      <button type="button" class="buttons fnc-btn">CLR</button>
-      <button type="button" class="buttons fnc-btn">DEL</button>
-      <button type="button" class="buttons fnc-btn" >%</button>
-      <button type="button" class="buttons opr-btn">/</button>
-      <button type="button" class="buttons">7</button>
-      <button type="button" class="buttons">8</button>
-      <button type="button" class="buttons">9</button>
-      <button type="button" class="buttons opr-btn">*</button>
-      <button type="button" class="buttons">4</button>
-      <button type="button" class="buttons">5</button>
-      <button type="button" class="buttons">6</button>
-      <button type="button" class="buttons opr-btn">-</button>
-      <button type="button" class="buttons">1</button>
-      <button type="button" class="buttons">2</button>
-      <button type="button" class="buttons">3</button>
-      <button type="button" class="buttons opr-btn">+</button>
-      <button type="button" class="buttons">.</button>
-      <button type="button" class="buttons">0</button>
-      <button type="button" id="isEqual"  class="buttons opr-btn">=</button>
+      <button type="button" class="buttons fnc-btn" data-clear>CLR</button>
+      <button type="button" class="buttons fnc-btn" data-action="delete">DEL</button>
+      <button type="button" class="buttons fnc-btn" data-action="operator">%</button>
+      <button type="button" class="buttons opr-btn" data-action="operator">/</button>
+
+      <button type="button" class="buttons" data-value="7">7</button>
+      <button type="button" class="buttons" data-value="8">8</button>
+      <button type="button" class="buttons" data-value="9">9</button>
+      <button type="button" class="buttons opr-btn" data-action="operator">*</button>
+ 
+      <button type="button" class="buttons" data-value="4">4</button>
+      <button type="button" class="buttons" data-value="5">5</button>
+      <button type="button" class="buttons" data-value="6">6</button>
+      <button type="button" class="buttons opr-btn" data-action="operator">-</button>
+
+      <button type="button" class="buttons" data-value="1">1</button>
+      <button type="button" class="buttons" data-value="2">2</button>
+      <button type="button" class="buttons" data-value="3">3</button>
+      <button type="button" class="buttons opr-btn" data-action="operator">+</button>
+
+      <button type="button" class="buttons" data-value=".">.</button>
+      <button type="button" class="buttons" data-value="0">0</button>
+      <button type="button" id="isEqual"  class="buttons opr-btn" data-action="calculate">=</button>
     </div>
   </div>
   <script src="script.js"></script>
